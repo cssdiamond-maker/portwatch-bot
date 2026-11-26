@@ -1,0 +1,45 @@
+name: Post race updates
+
+on:
+  schedule:
+    # Every 15 minutes (minutes 7, 22, 37, 52 - avoids the busy top of the hour).
+    # GitHub may run these a few minutes late. Times are UTC.
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch: # lets you start it by hand from the Actions tab
+
+permissions:
+  contents: write # needed to save state.json back to the repository
+
+concurrency:
+  group: race-bot
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install libraries
+        run: pip install -r requirements.txt
+
+      - name: Check the race and post to Discord
+        run: python bot.py --once
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          RACE_TOP_N: "10"
+          RACE_UPDATE_MODE: "post"
+
+      - name: Save what was already posted
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f state.json ]; then git add state.json; fi
+          git diff --cached --quiet || (git commit -m "Update bot state" && git push)
