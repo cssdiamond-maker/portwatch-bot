@@ -1,20 +1,20 @@
 {
-  "message_id": 1575563502783832085,
+  "message_id": 1575597069656395877,
   "race": {
+    "belobug": {
+      "name": "Belobug",
+      "rank": 1,
+      "score": 91.3
+    },
     "avatarmanz": {
       "name": "AvatarManz",
-      "rank": 1,
+      "rank": 2,
       "score": 81.8
     },
     "dexnom": {
       "name": "DexNom",
-      "rank": 2,
-      "score": 77.4
-    },
-    "belobug": {
-      "name": "Belobug",
       "rank": 3,
-      "score": 77.2
+      "score": 77.4
     },
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -42,5 +42,5 @@
       "score": 35.0
     }
   },
-  "updated": "2026-11-26T16:18:31.636Z"
+  "updated": "2026-11-26T19:14:28.197Z"
 }
