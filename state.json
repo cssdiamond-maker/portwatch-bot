@@ -1,41 +1,21 @@
 {
-  "message_id": 1575955254049120267,
+  "message_id": 1577430505165557862,
   "race": {
-    "victory-nvidia": {
-      "name": "VIctory-NVIDIA",
-      "rank": 1,
-      "score": 90.0
-    },
-    "dexnom": {
-      "name": "DexNom",
-      "rank": 2,
-      "score": 77.4
-    },
     "kelvaroq": {
       "name": "Kelvaroq",
-      "rank": 3,
+      "rank": 1,
       "score": 68.8
-    },
-    "victory-gta6": {
-      "name": "hyphennn",
-      "rank": 4,
-      "score": 59.8
     },
     "vitoriabr": {
       "name": "Uilian",
-      "rank": 5,
+      "rank": 2,
       "score": 59.6
-    },
-    "marvis": {
-      "name": "VIctory",
-      "rank": 6,
-      "score": 50.3
     },
     "xcl": {
       "name": "XCL",
-      "rank": 7,
+      "rank": 3,
       "score": 35.0
     }
   },
-  "updated": "2026-12-01T17:02:53.402Z"
+  "updated": "2026-12-01T20:17:35.350Z"
 }
