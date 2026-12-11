@@ -1,5 +1,5 @@
 {
-  "message_id": 1577430505165557862,
+  "message_id": 1581050251165302940,
   "race": {
     "kelvaroq": {
       "name": "Kelvaroq",
@@ -15,7 +15,52 @@
       "name": "XCL",
       "rank": 3,
       "score": 35.0
+    },
+    "lnx-victory": {
+      "name": "LNX-xsp (LNX-victory)",
+      "rank": 4,
+      "score": 10.0
+    },
+    "el1xr": {
+      "name": "El1xr",
+      "rank": 5,
+      "score": 7.2
+    },
+    "apexvi": {
+      "name": "ApexVI",
+      "rank": 6,
+      "score": 6.9
+    },
+    "mandy-port": {
+      "name": "Mandy Port",
+      "rank": 7,
+      "score": 6.6
+    },
+    "project-vi": {
+      "name": "Project VI",
+      "rank": 8,
+      "score": 6.6
+    },
+    "vispot": {
+      "name": "VIspot",
+      "rank": 9,
+      "score": 6.5
+    },
+    "scarlettedge": {
+      "name": "ScarlettEdge",
+      "rank": 10,
+      "score": 5.5
+    },
+    "minivi": {
+      "name": "MiniXS (formerly MiniVI)",
+      "rank": 11,
+      "score": 5.2
+    },
+    "betterxen": {
+      "name": "BetterXen",
+      "rank": 12,
+      "score": 2.9
     }
   },
-  "updated": "2026-12-11T16:45:17.267Z"
+  "updated": "2026-12-11T20:24:22.602Z"
 }
