@@ -1,5 +1,5 @@
 {
-  "message_id": 1581065720152723638,
+  "message_id": 1581151809278582905,
   "race": {
     "port-gellhorn": {
       "name": "Port Gellhorn",
@@ -16,91 +16,136 @@
       "rank": 3,
       "score": 60.3
     },
+    "revive": {
+      "name": "Project ReVIve (formerly VictoryX)",
+      "rank": 4,
+      "score": 60.0
+    },
     "vitoriabr": {
       "name": "Uilian",
-      "rank": 4,
+      "rank": 5,
       "score": 59.6
     },
     "tequesta": {
       "name": "Tequesta",
-      "rank": 5,
+      "rank": 6,
       "score": 56.2
     },
     "sixth-star": {
       "name": "Sixth Star",
-      "rank": 6,
+      "rank": 7,
       "score": 56.2
+    },
+    "ravana": {
+      "name": "Ravana",
+      "rank": 8,
+      "score": 39.5
+    },
+    "victoryx": {
+      "name": "Project ReVIve (formerly VictoryX)",
+      "rank": 9,
+      "score": 36.2
     },
     "xcl": {
       "name": "XCL",
-      "rank": 7,
+      "rank": 10,
       "score": 35.0
+    },
+    "gta-vi-astral": {
+      "name": "gta-vi-astral (ASTRAL)",
+      "rank": 11,
+      "score": 30.0
     },
     "lnx-victory": {
       "name": "LNX-xsp (LNX-victory)",
-      "rank": 8,
+      "rank": 12,
       "score": 10.0
     },
     "el1xr": {
       "name": "El1xr",
-      "rank": 9,
+      "rank": 13,
+      "score": 7.2
+    },
+    "el1xr-2": {
+      "name": "El1xr",
+      "rank": 14,
       "score": 7.2
     },
     "nonbigr": {
       "name": "NonbigR",
-      "rank": 10,
+      "rank": 15,
       "score": 7.1
     },
     "extreme": {
       "name": "extreme",
-      "rank": 11,
+      "rank": 16,
       "score": 7.0
     },
     "apexvi": {
       "name": "ApexVI",
-      "rank": 12,
+      "rank": 17,
       "score": 6.9
+    },
+    "butucas-build": {
+      "name": "Butuca's Build",
+      "rank": 18,
+      "score": 6.6
     },
     "mandy-port": {
       "name": "Mandy Port",
-      "rank": 13,
+      "rank": 19,
       "score": 6.6
     },
     "project-vi": {
       "name": "Project VI",
-      "rank": 14,
+      "rank": 20,
       "score": 6.6
     },
     "vispot": {
       "name": "VIspot",
-      "rank": 15,
+      "rank": 21,
       "score": 6.5
     },
     "victibard": {
       "name": "VIctibard",
-      "rank": 16,
+      "rank": 22,
+      "score": 6.2
+    },
+    "s3-victoryf": {
+      "name": "MiniVI (S3-VIctoryF)",
+      "rank": 23,
       "score": 6.2
     },
     "scarlettedge": {
       "name": "ScarlettEdge",
-      "rank": 17,
+      "rank": 24,
       "score": 5.5
     },
     "minivi": {
       "name": "MiniXS (formerly MiniVI)",
-      "rank": 18,
+      "rank": 25,
       "score": 5.2
+    },
+    "vividia": {
+      "name": "VIvidia",
+      "rank": 26,
+      "score": 3.5
     },
     "dingus-schmingus": {
       "name": "dingus-schmingus",
-      "rank": 19,
+      "rank": 27,
       "score": 3.5
+    },
+    "boxpcxs": {
+      "name": "boxpcxs",
+      "rank": 28,
+      "score": 3.2
     },
     "betterxen": {
       "name": "BetterXen",
-      "rank": 20,
+      "rank": 29,
       "score": 2.9
     }
   },
-  "updated": "2026-12-11T21:17:12.380Z"
+  "updated": "2026-12-12T03:17:29.468Z"
 }
